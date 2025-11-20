@@ -7,25 +7,18 @@ const _geist = Geist({ subsets: ["latin"] });
 const _geistMono = Geist_Mono({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: 'Developer Portfolio | Aspiring Developer',
-  description: 'Modern developer portfolio showcasing projects and skills',
-  generator: 'v0.app',
-  icons: {
-    icon: [
+  title: 'Sahil Patel',
+  description: 'developer portfolio',
+  images: [
       {
-        url: '/icon-light-32x32.png',
-        media: '(prefers-color-scheme: light)',
-      },
-      {
-        url: '/icon-dark-32x32.png',
-        media: '(prefers-color-scheme: dark)',
-      },
-      {
-        url: '/icon.svg',
-        type: 'image/svg+xml',
+        url: "https://pbs.twimg.com/profile_images/1990434301100670977/zbDKqXGy_400x400.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Sahil Patel",
       },
     ],
-    apple: '/apple-icon.png',
+  icons: {
+    icon: "https://pbs.twimg.com/profile_images/1990434301100670977/zbDKqXGy_400x400.jpg"
   },
 }
 
