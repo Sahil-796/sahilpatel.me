@@ -210,20 +210,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Tech Stack */}
-      <section className="space-y-6 animate-fade-in" style={{ animationDelay: "0.3s" }}>
-        <h2 className="text-xs font-bold text-muted-foreground uppercase tracking-widest">Tech Stack</h2>
-        <div className="flex flex-wrap gap-2">
-          {siteConfig.stack.map((tech) => (
-            <div
-              key={tech.name}
-              className="inline-flex items-center px-3 py-1.5 rounded-md bg-accent/10 text-foreground text-sm font-medium border border-accent/20 hover:bg-accent/15 hover:border-accent/30 transition-colors cursor-default"
-            >
-              {tech.name}
-            </div>
-          ))}
-        </div>
-      </section>
 
       {/* Achievements */}
       <section className="space-y-6 animate-fade-in" style={{ animationDelay: "0.4s" }}>
