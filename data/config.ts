@@ -2,7 +2,7 @@ export const siteConfig = {
   name: "Sahil Patel",
   title: "Full Stack Developer",
   subtitle: "Aspiring Developer",
-  bio: "CS student at Adani University, building things that (hopefully) work. Currently diving deep into full-stack development, AI integration, and solving algorithmic puzzles on LeetCode when I should be sleeping.",
+  bio: "CS student at Adani University, building things that (hopefully) work. Currently understanding how things work under the hood along my development journey.",
   email: "sp0709006@gmail.com",
   location: "Ahmedabad, Gujarat",
   status: "Open to opportunity",
