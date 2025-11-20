@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   description: 'developer portfolio',
   images: [
     {
-      url: profileImage,
+      url: 'https://pbs.twimg.com/profile_images/1990434301100670977/zbDKqXGy_400x400.jpg',
       width: 1200,
       height: 630,
       alt: "Sahil Patel",
