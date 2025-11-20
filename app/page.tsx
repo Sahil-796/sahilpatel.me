@@ -27,7 +27,6 @@ export default function Home() {
               <p>{siteConfig.bio}</p>
               <div className="flex items-center gap-2 text-sm">
                 <span>Based in {siteConfig.location}</span>
-                <span className="text-lg">{siteConfig.locationFlag}</span>
               </div>
             </div>
 
