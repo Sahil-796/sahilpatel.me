@@ -5,9 +5,7 @@ export const siteConfig = {
   bio: "CS student at Adani University, building things that (hopefully) work. Currently diving deep into full-stack development, AI integration, and solving algorithmic puzzles on LeetCode when I should be sleeping.",
   email: "sp0709006@gmail.com",
   location: "Ahmedabad, Gujarat",
-  locationFlag: "🇮🇳",
-  status: "Available for new projects",
-  phone: "+91 8238871151",
+  status: "Open to opportunity",
 
   socials: {
     github: "https://github.com/Sahil-796",
