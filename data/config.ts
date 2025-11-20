@@ -39,7 +39,7 @@ export const siteConfig = {
       description:
         "A modular load balancer built in Go, supporting different strategies, active and passive health checks and configuration management. Buolt for leaning and experimentational purposes",
       link: "https://github.com/Sahil-796/golem",
-      liveLink: "https://codecracker-nu.vercel.app",
+      liveLink: "https://github.com/Sahil-796/golem"",
       status: "Active",
       isSold: false,
       tags: [],
