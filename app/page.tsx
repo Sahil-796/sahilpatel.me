@@ -282,23 +282,7 @@ export default function Home() {
         </p>
       </section>
 
-      {/* Footer */}
-      <footer
-        className="pt-12 pb-8 text-sm text-muted-foreground flex flex-col md:flex-row items-center justify-between gap-4 border-t border-border animate-fade-in"
-        style={{ animationDelay: "0.7s" }}
-      >
-        <p>
-          Built with <span className="text-red-500">♥</span> by {siteConfig.name}
-        </p>
-        <Link
-          href={siteConfig.socials.github}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="hover:text-foreground transition-colors"
-        >
-          This website is open source
-        </Link>
-      </footer>
+
     </main>
   )
 }
