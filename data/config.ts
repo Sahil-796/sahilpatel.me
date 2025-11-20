@@ -16,56 +16,44 @@ export const siteConfig = {
   skills: {
     backend: ["Next.js", "FastAPI", "Node.js", "Express.js", "Drizzle ORM", "RESTful APIs", "OAuth"],
     database: ["PostgreSQL", "MongoDB"],
-    languages: ["TypeScript", "JavaScript", "Python", "C", "C++"],
+    languages: ["TypeScript", "JavaScript", "Python", "C"],
     tools: ["Git", "GitHub", "Postman", "Docker"],
-    computerScience: ["Data Structures and Algorithms", "DBMS", "RAG", "Computer Networks"],
+    computerScience: ["Data Structures and Algorithms", "DBMS", "RAG", "Computer Networks (Basics)"],
   },
 
-  stack: [
-    { name: "Next.js" },
-    { name: "React" },
-    { name: "TypeScript" },
-    { name: "FastAPI" },
-    { name: "Python" },
-    { name: "Node.js" },
-    { name: "PostgreSQL" },
-    { name: "MongoDB" },
-    { name: "Tailwind CSS" },
-    { name: "Git" },
-  ],
 
   projects: [
     {
       title: "ZendraPdf",
       description:
         "AI-driven PDF generation platform with Next.js + FastAPI architecture. Features 4-layer prompt refinement pipeline and context-based retrieval with custom PDF manipulation tools.",
-      link: "https://github.com/sahilpatel/zendrapdf",
+      link: "https://github.com/Sahil-796/pdflens",
       liveLink: "https://zendrapdf.vercel.app",
       status: "Active",
       isSold: false,
       tags: ["Next.js", "FastAPI", "AI", "PDF"],
       year: "2024",
     },
+        {
+      title: "Golem",
+      description:
+        "A modular load balancer built in Go, supporting different strategies, active and passive health checks and configuration management. Buolt for leaning and experimentational purposes",
+      link: "https://github.com/Sahil-796/golem",
+      liveLink: "https://codecracker-nu.vercel.app",
+      status: "Active",
+      isSold: false,
+      tags: [],
+      year: "2024",
+    },
     {
       title: "ApiForge",
       description:
         "Full-stack mock API builder supporting all REST methods with Gemini-powered data generation. Features custom logic injection per route using VM2 sandbox and project-based API keys.",
-      link: "https://github.com/sahilpatel/apiforge",
-      liveLink: "https://apiforge.vercel.app",
+      link: "https://github.com/Sahil-796/apiforge",
+      liveLink: "https://apiforge-orpin.vercel.app",
       status: "Active",
       isSold: false,
       tags: ["React", "Gemini", "APIs", "Sandbox"],
-      year: "2024",
-    },
-    {
-      title: "CodeCracker",
-      description:
-        "Competitive programming analytics platform aggregating user data from multiple coding sites. Features dynamic stats tracking, token-based auth, and friends leaderboard system.",
-      link: "https://github.com/sahilpatel/codecracker",
-      liveLink: "https://codecracker.vercel.app",
-      status: "Active",
-      isSold: false,
-      tags: ["React", "Node.js", "MongoDB", "Analytics"],
       year: "2024",
     },
   ],
